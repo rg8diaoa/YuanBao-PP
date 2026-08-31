@@ -1,0 +1,22 @@
+{
+  "name": "ybpp",
+  "version": "3.4.0",
+  "private": true,
+  "description": "元宝++ · 给一次性会话型 AI Agent 的外置记忆与技能系统",
+  "license": "Apache-2.0",
+  "workspaces": [
+    "packages/core",
+    "packages/cli"
+  ],
+  "scripts": {
+    "build:ext": "node packages/cli/src/build-ext.js",
+    "test": "node packages/core/test/run.js && node packages/cli/test/run.js",
+    "cli": "node packages/cli/src/index.js",
+    "check:probe": "node packages/cli/src/check-probe.js",
+    "check": "node tools/check-standards.js",
+    "verify-memory": "python3 tools/tdocs-sync.py verify"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
