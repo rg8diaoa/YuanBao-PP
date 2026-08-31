@@ -1,8 +1,0 @@
-{
-  "name": "@ybpp/core",
-  "version": "3.4.0",
-  "description": "元宝++ 记忆引擎：索引、检索、衰减、蒸馏、delta",
-  "main": "src/index.js",
-  "type": "commonjs",
-  "license": "Apache-2.0"
-}
