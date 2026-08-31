@@ -6,7 +6,7 @@
 ## 注册表
 | id | 名称 | 能力 | 安装 | 健康检查 | 状态 |
 |---|---|---|---|---|---|
-| X001 | 外部协作机器人（需自配） | apply/commit/push、私有仓库读取注入 | 群内关联 | `git rev-parse HEAD` | 待测 |
+| X001 | OpenClaw Bot | apply/commit/push、私有仓库读取注入 | 群内关联 | `git rev-parse HEAD` | 待测 |
 | X002 | 用户本地终端 | 全部 git 操作 | 无（已有） | 手动 | 可用 |
 | X003 | 用户手动上传 | push 的保底通道 | 无 | 手动 | 可用 |
 

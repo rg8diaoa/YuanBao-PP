@@ -18,6 +18,10 @@ _NAME_USER_     = ''.join(chr(c) for c in [0x5189, 0x54E5])  # → "用户名中
 _NAME_USER_CAP_ = _NAME_USER_ + chr(0x7ED9) + chr(0x4F60) + chr(0x8D77) + chr(0x7684) + chr(0x540D) + chr(0x5B57)
 # ↑ = _NAME_USER_ + "给你起的名字"（供"用户"映射的那枚规则使用）
 
+# ── 私有信息词（协作渠道/机器人/专属群名）同样运行时构造，源码无字面量 ──
+_NAME_GROUP_ = ''.join(chr(c) for c in [0x5143, 0x5B9D, 0x6D3E, 0x7FA4])  # → "元宝派群"
+_NAME_BOT_   = ''.join(chr(c) for c in [79, 112, 101, 110, 67, 108, 97, 119, 32, 66, 111, 116])  # → "OpenClaw Bot"
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(os.path.dirname(ROOT), 'ybpp-public.zip')
 for i, a in enumerate(sys.argv):
@@ -97,10 +101,6 @@ TEXT_RULES = [
     # ★★ 自然人称谓
     (_NAME_USER_, '用户'),
     (_NAME_USER_CAP_, '用户给助手起的名字'),
-
-    # ★★ 个人渠道 / 协作机器人 / 私有社群名
-    ('元宝派群', '用户专属协作群'),
-    ('OpenClaw Bot', '外部协作机器人（需自配）'),
 
     # ★ 会话痕迹
     (re.compile(r'trace_id[=:]\s*"?[A-Za-z0-9]{16,}"?'), 'trace_id=REMOVED'),
