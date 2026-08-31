@@ -98,6 +98,10 @@ TEXT_RULES = [
     (_NAME_USER_, '用户'),
     (_NAME_USER_CAP_, '用户给助手起的名字'),
 
+    # ★★ 个人渠道 / 协作机器人 / 私有社群名
+    ('元宝派群', '用户专属协作群'),
+    ('OpenClaw Bot', '外部协作机器人（需自配）'),
+
     # ★ 会话痕迹
     (re.compile(r'trace_id[=:]\s*"?[A-Za-z0-9]{16,}"?'), 'trace_id=REMOVED'),
     (re.compile(r'https://yuanbao\.tencent\.com/chat/[A-Za-z0-9]+[^\s`)\]]*'),
