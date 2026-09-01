@@ -87,7 +87,7 @@
 |---|---|
 | github.com / gitee.com / qq.com / baidu.com | ❌ 全部 **403** |
 | raw.githubusercontent.com | ✅ **可用** |
-| api.github.com（列目录） | ❌ 被安全审核拦截 |
+| api.github.com（列目录） | ✅ 可用（2026-09-01 重测推翻） |
 | `git clone` | ❌ 403，退出码 128 |
 
 ## 出网机制
@@ -101,8 +101,8 @@
 - `web_fetch` 读取 raw 链接 ✅
 
 ## 三条推论（已验证）
-1. **我读得到 GitHub，但推不上去** → 读写不对称
-2. **我列不了目录** → 必须有 INDEX 做检索，不能靠遍历
+1. **我读得到 GitHub，推不上去是缺凭据不是网络** → api 写返回 401（抵达 GitHub，补 token 即可）；https push 403 才是代理拦截（见 M013）
+2. **能列目录，但逐份取回慢** → INDEX 用于成本控制（约 4.8 秒/份），不是因为不能遍历
 3. **大文件读取会被摘要化** → 强制分片 ≤2KB
 
 ## INFER（未确认，勿当事实）
@@ -174,7 +174,7 @@
 
 ## 阻塞点
 - **探针 v2 未真机验证**（我只能静态校验，46 项）
-- GitHub 未 push（Q001 仍 pending）
+- ✅ GitHub 已 push（Q001 完成）：`github.com/rg8diaoa/YuanBao-PP`（public 脱敏版）
 
 ## ★未验证的事（不许猜）★
 - 元宝实际输入框选择器 → 未知（探针 v1 抓空）

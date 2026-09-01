@@ -16,6 +16,11 @@
 | S011 | L2 | multimodal | 图片,视频,多模态,生图,识图 | `skills/multimodal.md` | 7 | active |
 | S012 | L2 | spec-driven-develop | 规格,需求,方案,验收,开发 | `skills/spec-driven-develop.md` | 8 | active |
 | S013 | L2 | diagnostics-export | 诊断,排查,日志,失败,错误 | `skills/diagnostics-export.md` | 6 | active |
+| S014 | L1 | tdocs-ops | 腾讯文档,tdocs,上传,检索,列举,文件夹,翻页,配额,36 | `skills/tdocs-ops.md` | 10 | pinned |
+| S015 | L1 | kb-wiki | 知识库,建库,同步,wiki,迁移,索引,归档 | `skills/kb-wiki.md` | 10 | pinned |
+| S016 | L2 | secret-ops | 密钥,token,凭据,加密,凭证,PAT,解密串 | `skills/secret-ops.md` | 9 | active |
+| S017 | L2 | github-push | push,推送,github,提交,401,403,ssh,token | `skills/github-push.md` | 9 | active |
+| S018 | L2 | local-search | 全文检索,搜索记忆,FTS5,本地索引,jieba | `skills/local-search.md` | 7 | active |
 
 ## 自动激活
 Skill 头部写 `> 激活：任务含 <关键词> 时自动载入`

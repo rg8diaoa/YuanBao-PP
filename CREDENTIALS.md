@@ -63,7 +63,7 @@ tdocs-cli manage get-content --file-id "<你的_索引_file_id>" --format plain 
 | 目标 | 状态 |
 |---|---|
 | `raw.githubusercontent.com` | ✅ 可读 |
-| `api.github.com`（列目录） | ❌ 被拦截 |
+| `api.github.com`（列目录） | ✅ 可用（2026-09-01 重测） |
 | `github.com` / `gitee.com` | ❌ 403 |
 | 腾讯文档 CLI | ✅ 读写（仅 PC 端） |
 

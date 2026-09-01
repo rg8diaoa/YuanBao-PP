@@ -23,8 +23,13 @@
 
 读完 SEED 就知道去读 INDEX，然后按关键词检索记忆。**无需其他说明。**
 
-> ⚠️ 实测约束：`raw.githubusercontent.com` 可读，但 **`api.github.com` 被拦截**
-> → **列不了目录** → 所以必须靠 INDEX 检索，不能靠遍历。这就是 INDEX 存在的原因。
+> ✅ 通道实测（2026-09-01 重测，见 `memory/longterm/sandbox-facts-20260901.md`）：
+> `raw` / `codeload` / `api.github.com` **均可用**（api 能列目录，推翻旧记录）；
+> `github.com` 与 `git clone` 仍 403。
+> INDEX 保留的理由是**成本控制**（逐份取回约 4.8 秒/份），**不是"列不了目录"**。
+>
+> 记忆另有腾讯文档镜像（见 `reports/tdocs-kb-tests-20260901.md`），
+> 走文件夹层级 + 标题关键词检索，可作为不依赖 GitHub 的第二自举路径。
 
 ## 快速开始
 
