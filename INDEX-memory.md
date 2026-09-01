@@ -20,3 +20,7 @@ pinned 永不衰减
 | D010 | L2 | reference | 打包,脱敏,公开,隐私,屏蔽,凭证 | `memory/longterm/decisions-d010.md` | 8 | D0 | active |
 | D011 | L2 | reference | 交付,git,仓库,打包,必须带 | `memory/longterm/decisions-d011.md` | 9 | D0 | active |
 | M010 | L1 | reference | 用法,怎么用,加载,自举,复用,给别人用 | `memory/longterm/usage.md` | 10 | D0 | active |
+| M011 | L1 | reference | 持久化,沙盒,探针,跨会话,TTL,销毁,验证,user_persistent_data | `memory/longterm/sandbox-persistence.md` | 10 | D0 | pinned |
+| M012 | L1 | reference | 沙盒,网络,重测,codeload,api,时区,UTC,挂载,推翻 | `memory/longterm/sandbox-facts-20260901.md` | 9 | D0 | active |
+| M013 | L1 | reference | push,推送,github,写,api,401,token,凭据,ssh,403 | `memory/longterm/github-push-facts.md` | 9 | D0 | active |
+| M017 | L1 | reference | 核查,旧库,198,翻页,上限50,base64,明文,沙盒,空间,云,df,du,配额 | `memory/longterm/audit-20260901.md` | 9 | D0 | active |

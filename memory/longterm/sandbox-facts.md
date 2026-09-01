@@ -31,3 +31,4 @@
   → 同步记忆请切到 PC 端，不必反复重试
 
 → 可用能力与推论见 `sandbox-facts-capability.md`
+→ ★2026-09-01 重测推翻多条（api 可列目录、codeload 可用、时钟 UTC）：见 `sandbox-facts-20260901.md`（M012）

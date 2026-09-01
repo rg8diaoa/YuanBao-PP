@@ -19,6 +19,7 @@
 | S001 | 会话结束,收尾,回写 | `skills/session-close.md` |
 | S009 | 产物,交付,下载 | `skills/artifact-manager.md` |
 | V001 | 开场,种子,URL | `saved/seed-prompt.md` |
+| M011 | 持久化,探针,跨会话,TTL | `memory/longterm/sandbox-persistence.md` |
 
 ## ★keywords 写法（原子化）★
 写**用户会怎么问**，不写"文件叫什么"。
